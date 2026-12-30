@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PUpupu</title>
+    <style>
+        body{
+            display: grid;
+            place-items: center;
+            background-color: #113d77;
+            width: 100%;
+        }
+        h1, h5{
+            color: white;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        #board{
+            width: 480px;
+        }
+
+        .piece-box{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+        }
+        .black-box{
+            background-color: lch(76.59% 35.98 270.31);
+        }
+        .white-box{
+            background-color: #ffffff;
+        }
+        .div-row{
+            display: flex;
+        }
+        .piece-box img{
+            width: 100%;
+            height: 100%;
+        }
+        .selected {
+            background-color: rgba(255, 255, 0, 0.5);
+        }
+        .black-box.available{
+            background-color: #1355ac;
+        }
+        .white-box.available{
+            background-color: #1767cf;
+        }
+        .canmoveto{
+            background-color: red;
+        }
+        .choice{
+            position: fixed;
+            width: 200px;
+            height: 100px;
+            background-color: #ffffff;
+            border: solid 3px black;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>XRAY Xhess + Absurd mode</h1>
+    <h5>Hi and welcome! Hope you like little stuff i did</h5>
+    <div id="board"></div>
+    <script src="pieces.js"></script>
+</body>
+</html>
